@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>FocusQuest — Zona bloqueada</title>
+  <link rel="stylesheet" href="../shared/theme.css" />
+  <link rel="stylesheet" href="blocked.css" />
+</head>
+<body>
+  <main class="panel">
+    <img class="guardian sprite" src="../assets/sprites/guardian.svg" width="96" height="96" alt="Guardián del Foco" />
+    <h1>¡Alto, aventurero!</h1>
+    <p class="site">El Guardián del Foco protege <strong id="domain">este sitio</strong>.</p>
+    <p>Estás en mitad de una misión de concentración.<br />
+       Tiempo restante de misión: <strong id="time-left">--:--</strong></p>
+    <p class="xp-note" id="xp-note" hidden></p>
+
+    <!-- Paso 0: decisión -->
+    <div class="step" id="step-choice">
+      <button class="btn" id="retreat">Volver a la misión</button>
+      <button class="btn btn-ghost" id="negotiate">Negociar con el guardián…</button>
+    </div>
+
+    <!-- Paso 1: espera -->
+    <div class="step" id="step-wait" hidden>
+      <p>El guardián te observa en silencio. Reflexiona mientras esperas.</p>
+      <div class="bar"><div class="fill" id="wait-fill"></div></div>
+      <p class="muted" id="wait-text"></p>
+      <button class="btn btn-ghost" id="cancel-wait">Mejor no. Volver a la misión</button>
+    </div>
+
+    <!-- Paso 2: justificación -->
+    <div class="step" id="step-justify" hidden>
+      <p>Escribe por qué <em>necesitas</em> entrar ahora (no se puede pegar texto):</p>
+      <textarea id="reason" rows="4" spellcheck="false"></textarea>
+      <p class="muted" id="chars-left"></p>
+      <button class="btn btn-danger" id="confirm" disabled>Abandonar la misión y entrar</button>
+      <button class="btn btn-ghost" id="cancel-justify">Retirarme con honor</button>
+    </div>
+  </main>
+  <script type="module" src="blocked.js"></script>
+</body>
+</html>

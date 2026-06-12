@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>FocusQuest — Configuración</title>
+  <link rel="stylesheet" href="../shared/theme.css" />
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main>
+    <h1>
+      <img class="sprite" src="../assets/sprites/scroll.svg" width="28" height="28" alt="" />
+      Tablón de misiones
+    </h1>
+
+    <section class="panel">
+      <h2>Sitios bloqueados</h2>
+      <p class="muted">Un dominio por línea (ej. <code>youtube.com</code>). Se bloquean también sus subdominios.</p>
+      <textarea id="sites" rows="10" spellcheck="false"></textarea>
+    </section>
+
+    <section class="panel">
+      <h2>Misiones y fricción</h2>
+      <label>Duraciones de misión (máx. 3, minutos enteros positivos, separadas por comas)
+        <input id="durations" type="text" placeholder="25, 50, 90" />
+      </label>
+      <label>Espera del guardián (segundos)
+        <input id="wait" type="number" min="5" max="600" />
+      </label>
+      <label>Mínimo de caracteres de la justificación
+        <input id="min-chars" type="number" min="10" max="1000" />
+      </label>
+      <label>Minutos de acceso tras un bypass
+        <input id="access" type="number" min="1" max="120" />
+      </label>
+    </section>
+
+    <section class="panel">
+      <h2>Misión diaria</h2>
+      <p class="muted">Recibe una invitación a iniciar una misión a la hora indicada. Un clic en la notificación la arranca (solo si no hay misión activa).</p>
+      <label class="label-inline">
+        <input type="checkbox" id="daily-enabled" />
+        Activar recordatorio diario
+      </label>
+      <label>Hora
+        <input id="daily-time" type="time" />
+      </label>
+      <label>Duración (min)
+        <input id="daily-minutes" type="number" min="1" max="480" />
+      </label>
+    </section>
+
+    <button class="btn" id="save">Guardar</button>
+    <span class="muted" id="status"></span>
+
+    <section class="panel">
+      <h2>Copia de seguridad</h2>
+      <p class="muted">Exporta tu progreso e ajustes a un archivo JSON, o impórtalos desde una copia anterior.</p>
+      <button class="btn" id="export">Exportar aventura (.json)</button>
+      <button class="btn" id="import">Importar aventura…</button>
+      <input type="file" id="import-file" accept="application/json" hidden />
+    </section>
+
+    <section class="panel danger-zone">
+      <h2>Zona de peligro</h2>
+      <p class="muted">Borra todo tu progreso: XP, nivel, racha, trofeos, estadísticas y ajustes. Si hay una misión activa, se cancela. No se puede deshacer.</p>
+      <button class="btn btn-danger" id="reset">💀 Reiniciar aventura</button>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

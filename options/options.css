@@ -1,0 +1,44 @@
+body {
+  background-image: url("../assets/sprites/bricks.svg");
+  background-size: 96px 96px;
+}
+
+main {
+  max-width: 600px;
+  margin: 32px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+textarea {
+  width: 100%;
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+label input {
+  width: 120px;
+}
+
+#status {
+  margin-left: 8px;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../shared/theme.css" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <img class="sprite" src="../assets/sprites/sword.svg" width="24" height="24" alt="" />
+    <h1>FocusQuest</h1>
+    <img class="sprite" src="../assets/sprites/sword.svg" width="24" height="24" alt="" />
+  </header>
+
+  <section class="panel" id="character">
+    <div class="char-row">
+      <span id="char-title">Aprendiz del Foco</span>
+      <span id="char-level">Nv. 1</span>
+    </div>
+    <div class="bar"><div class="fill" id="xp-fill"></div></div>
+    <div class="char-row muted">
+      <span id="xp-text">0 XP</span>
+      <span id="streak"><img class="sprite" src="../assets/sprites/flame.svg" width="14" height="14" alt="racha" /> <span id="streak-days">0</span></span>
+    </div>
+  </section>
+
+  <section class="panel" id="mission-idle">
+    <p>No hay misión activa. ¿Listo para concentrarte?</p>
+    <div class="duration-row" id="durations"></div>
+  </section>
+
+  <section class="panel" id="mission-active" hidden>
+    <p class="mission-label">
+      <img class="sprite" src="../assets/sprites/shield.svg" width="18" height="18" alt="" />
+      Misión en curso
+    </p>
+    <div class="time-left" id="time-left">--:--</div>
+    <div class="bar"><div class="fill" id="mission-fill"></div></div>
+    <button class="btn btn-danger" id="abandon">Abandonar misión</button>
+  </section>
+
+  <section class="panel" id="achievements-panel">
+    <h2>Salón de trofeos</h2>
+    <div class="medals" id="medals"></div>
+  </section>
+
+  <section class="panel" id="week-panel">
+    <h2>Tu semana</h2>
+    <div class="week" id="week"></div>
+  </section>
+
+  <section class="stats muted" id="stats"></section>
+
+  <footer>
+    <button class="btn btn-ghost" id="open-options">⚙ Configurar lista de sitios</button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

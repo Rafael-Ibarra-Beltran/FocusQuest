@@ -1,0 +1,62 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url("../assets/sprites/bricks.svg");
+  background-size: 96px 96px;
+}
+
+main {
+  max-width: 560px;
+  width: 92%;
+  padding: 40px 32px;
+}
+
+.guardian {
+  margin-bottom: 12px;
+  filter: drop-shadow(0 6px 0 rgba(0, 0, 0, 0.5));
+  animation: guardian-idle 2s steps(2) infinite;
+}
+
+@keyframes guardian-idle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.site strong {
+  color: var(--gold);
+}
+
+#time-left {
+  font-family: var(--pixel-font);
+  font-size: 14px;
+  color: var(--gold);
+}
+
+.step[hidden] {
+  display: none;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.xp-note {
+  font-family: var(--pixel-font);
+  font-size: 10px;
+  color: var(--gold);
+}
+
+textarea {
+  resize: vertical;
+}
